@@ -1,4 +1,4 @@
-(API backend here: https://github.com/thedaythatlast/link-shortener)
+(API backend here: https://github.com/thedaythatlast/link-shortener).
 React-based frontend for the link shortener API backend. UI components and structures generated with Antigravity, some components' logics are manually coded or modified.
 
 ### Prerequisites
